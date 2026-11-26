@@ -41,13 +41,13 @@ The interface is designed to make library services easy to explore while maintai
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/Swarda-Deshkar/bookhub.git
+git clone https://github.com/prakrutikothari11/CWS-mini-project.git
 ```
 
 ### 2. Navigate to the project folder
 
 ```bash
-cd bookhub
+cd CWS-mini-project
 ```
 
 ### 3. Run the website
@@ -61,7 +61,7 @@ No backend setup or package installation is required for the current prototype.
 ## 📂 Project Structure
 
 ```text
-bookhub/
+CWS-mini-project/
 ├── index.html
 └── README.md
 ```
